@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://orberys.com
+Sitemap: https://orberys.com/sitemap.xml
