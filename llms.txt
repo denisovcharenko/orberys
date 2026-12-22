@@ -48,6 +48,7 @@ Based in Ukraine and Montenegro, working remotely with clients in other countrie
 - [Webflow agency or freelancer: how to choose](https://orberys.com/guides/webflow-agency-or-freelancer): When one Webflow freelancer is enough, when you need a studio, what to ask either of them, and which warning signs to look for.
 - [3D product models on a website: real-time or video](https://orberys.com/guides/3d-product-website): When a product site needs a real-time 3D model and when rendered video is better, which file formats to use, how to keep pages fast, and what it costs.
 - [Landing page or website: which do you need](https://orberys.com/guides/landing-page-or-website): When one page is enough, when you need several, how each works in search, and what both cost with us: from $1,500 and $3,000.
+- [Can you edit your website yourself after launch](https://orberys.com/guides/edit-website-yourself): What you can change on your own site in Webflow, WordPress or custom code, what still needs a developer, and what to agree with the studio before the build.
 
 ## Case studies
 
